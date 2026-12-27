@@ -10,8 +10,8 @@ without a phone or a network. It only receives and never transmits.
 > A listening aid, not for navigation. The data ages and may be wrong: the
 > official charts are the reference.
 
-Version 0.6 has not been tested on a radio yet. The screens below are drawn by
-the app's code on a computer.
+Tested on a radio, with and without GPS. The screens below are drawn by the
+app's code on a computer.
 
 ## What you need
 
