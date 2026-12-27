@@ -28,6 +28,8 @@ yet.**
 | Airfield OC | Oceania | [71 KB](apps/airfields/uvk1-uvk5v3/AirfieldOC-v0.6.app?raw=true) | [71 KB](apps/airfields/uvk10pro/AirfieldOC-v0.6.app?raw=true) |
 | Airfield SA | South America | [187 KB](apps/airfields/uvk1-uvk5v3/AirfieldSA-v0.6.app?raw=true) | [187 KB](apps/airfields/uvk10pro/AirfieldSA-v0.6.app?raw=true) |
 
+The files of the two radios are identical in this version: either works on both.
+
 One is enough: they hold the same app with other airfields. The list around you
 needs a position: the GPS of the UV-K10 Pro, or K5Viewer on any radio.
 
