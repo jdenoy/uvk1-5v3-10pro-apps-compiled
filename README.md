@@ -45,8 +45,10 @@ Data: SIA (France, AIRAC cycle of 24/12/2026) and
 ## App Update 0.3
 
 Installs or updates the apps of a UV-K10 Pro over Bluetooth. Tried on one
-radio, from a Mac. There is no phone app for it yet. Bluetooth needs a firmware newer than
-8.0.0.
+radio, from a Mac. Bluetooth needs a firmware newer than 8.0.0.
+
+Install App Update once from a computer, then send it apps from the
+[web page](https://jdenoy.github.io/uvk10pro_app-update/), in Chrome.
 
 [Download, 6 KB](apps/appupdate/AppUpdate-v0.3.app?raw=true),
 [user manual](apps/appupdate/README.md),

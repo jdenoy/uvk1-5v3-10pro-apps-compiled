@@ -4,7 +4,7 @@ Installs or updates the apps of your UV-K10 Pro over Bluetooth, one `.app` file
 at a time. UV-K10 Pro only.
 
 **Version 0.3 has been tried on one radio only, from a Mac.** Back up your radio before you
-use it. There is no phone app yet either.
+use it.
 
 ## What you need
 
@@ -17,7 +17,8 @@ use it. There is no phone app yet either.
 ## Update an app
 
 1. Open App Update. The radio shows up as `K10-UPDATE`.
-2. Send the file.
+2. Send the file from the [web page](https://jdenoy.github.io/uvk10pro_app-update/), in Chrome on Android or on a
+   computer. In Brave, turn Bluetooth on first: the page explains how.
 3. The radio shows the name, the versions and the size. `MENU` accepts, `EXIT`
    refuses. Check that it is the app you sent: anyone in range can offer a file
    while App Update is open, and an app can do anything to your radio.
