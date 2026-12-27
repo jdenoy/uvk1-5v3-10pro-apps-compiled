@@ -3,7 +3,7 @@
 Installs or updates the apps of your UV-K10 Pro over Bluetooth, one `.app` file
 at a time. UV-K10 Pro only.
 
-**Version 0.1 has not been tried on a radio yet.** Back up your radio before you
+**Version 0.3 has been tried on one radio only, from a Mac.** Back up your radio before you
 use it. There is no phone app yet either.
 
 ## What you need

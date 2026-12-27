@@ -42,13 +42,13 @@ needs a position: the GPS of the UV-K10 Pro, or K5Viewer on any radio.
 Data: SIA (France, AIRAC cycle of 24/12/2026) and
 [OurAirports](https://ourairports.com/data/) (public domain).
 
-## App Update 0.1
+## App Update 0.3
 
-Installs or updates the apps of a UV-K10 Pro over Bluetooth. Not tried on a radio
-yet, and there is no phone app for it yet. Bluetooth needs a firmware newer than
+Installs or updates the apps of a UV-K10 Pro over Bluetooth. Tried on one
+radio, from a Mac. There is no phone app for it yet. Bluetooth needs a firmware newer than
 8.0.0.
 
-[Download, 6 KB](apps/appupdate/AppUpdate-v0.1.app?raw=true),
+[Download, 6 KB](apps/appupdate/AppUpdate-v0.3.app?raw=true),
 [user manual](apps/appupdate/README.md),
 [changelog](apps/appupdate/CHANGELOG.md).
 
