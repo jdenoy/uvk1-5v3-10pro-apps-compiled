@@ -1,6 +1,6 @@
 # Airfields: user manual
 
-For version 0.6. By Johan Denoyer (F4WAT).
+For version 0.7. By Johan Denoyer (F4WAT).
 
 Airfields finds an airfield by its ICAO code, or lists those around you, and
 lets you listen to their frequencies in AM. The data is in the app: it works
@@ -10,7 +10,7 @@ without a phone or a network. It only receives and never transmits.
 > A listening aid, not for navigation. The data ages and may be wrong: the
 > official charts are the reference.
 
-Tested on a radio, with and without GPS. The screens below are drawn by the
+Version 0.6 was tested on a radio, with and without GPS. The screens below are drawn by the
 app's code on a computer.
 
 ## What you need
@@ -85,8 +85,17 @@ while the squelch is open, and the squelch threshold: `1` raises it, `7` lowers
 it, by 2 dB. `*` keeps the squelch open (`MON`). The status line gives the
 source of the data.
 
-Frequencies are shown with their channel name, as on the charts. For an 8.33 kHz
-channel the radio tunes the real carrier: 118.305 is 118.300 MHz.
+### Two numbers for a frequency
+
+Since the change to 8.33 kHz spacing, the number on the charts is a channel name,
+not always the frequency. The app shows both:
+
+- in big, the channel name, as on the charts;
+- in small, the frequency the radio is tuned to (`SMALL=RX`), rounded to 1 kHz.
+  Nothing there means it is the same number.
+
+The ATIS of LFLC is 136.405 on the chart, and the radio listens on 136.400 MHz.
+To listen from the VFO, enter the small one, in AM.
 
 ### Labels
 
@@ -108,8 +117,8 @@ Other labels are shown as the source gives them, cut to four characters.
 
 ![Default frequencies](images/default.png)
 
-In France, the app proposes the common air to air channels of the AIP, marked
-`DEFAULT`: 123.500, 125.335 for microlight fields, 123.065 for mountain strips.
+In France, the app proposes the common air to air channels of the AIP, with
+`DEFAULT` in the status line: 123.500, 125.335 for microlight fields, 123.065 for mountain strips.
 The airfield may use another one. Elsewhere the app shows `NO DATA`.
 
 ## Keys
@@ -127,8 +136,7 @@ The airfield may use another one. Elsewhere the app shows `NO DATA`.
 
 - 118 to 144 MHz only: the civil airband and military channels up to 144 MHz, no
   UHF.
-- Ten airfields outside France list 121.500 MHz, the distress frequency, as in
-  the source data.
+- 121.500 MHz, the distress frequency, is not listed.
 - Distances are within about 0.3 km, in the tests on a computer.
 - Names are shortened to fit the screen.
 - Some countries restrict listening to these frequencies: check the rules of
@@ -143,6 +151,11 @@ The airfield may use another one. Elsewhere the app shows `NO DATA`.
   app shows `OURAIRPORTS`.
 
 A new version of the app is the only way to update the data.
+
+## Versions
+
+- 0.7: the tuned frequency next to the channel name; 121.500 MHz removed.
+- 0.6: first version shared.
 
 ## Licence
 

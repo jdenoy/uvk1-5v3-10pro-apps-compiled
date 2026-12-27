@@ -8,7 +8,7 @@ They need F4HWN **8.0.0 or later**:
 [UV-K10 Pro](https://github.com/armel/uv-k10pro-firmware-custom/releases).
 Install them as any other app of this firmware.
 
-## Airfields 0.6
+## Airfields 0.7
 
 Finds an airfield by its ICAO code, or those within 5 to 100 km of you, and
 receives their frequencies in AM. Receive only.
@@ -16,18 +16,21 @@ receives their frequencies in AM. Receive only.
 **A listening aid, not for navigation.** The data ages and may be wrong: the
 official charts are the reference.
 
-Tested on a radio, with and without GPS.
+New in 0.7: the frequency the radio is really tuned to, in small next to the
+channel name of the charts. 121.500 MHz is no longer listed.
+
+Version 0.6 was tested on a radio, with and without GPS.
 
 | App | Airfields | Download |
 |---|---|---|
-| Airfield WW | the world: only airfields with a four-letter code and a known frequency | [226 KB](apps/airfields/AirfieldWW-v0.6.app?raw=true) |
-| Airfield EU | Europe, Turkey, Cyprus, Russia to 60 E | [161 KB](apps/airfields/AirfieldEU-v0.6.app?raw=true) |
-| Airfield FR | France, every airfield | [47 KB](apps/airfields/AirfieldFR-v0.6.app?raw=true) |
-| Airfield AF | Africa | [69 KB](apps/airfields/AirfieldAF-v0.6.app?raw=true) |
-| Airfield AS | Asia | [90 KB](apps/airfields/AirfieldAS-v0.6.app?raw=true) |
-| Airfield NA | North America | [131 KB](apps/airfields/AirfieldNA-v0.6.app?raw=true) |
-| Airfield OC | Oceania | [71 KB](apps/airfields/AirfieldOC-v0.6.app?raw=true) |
-| Airfield SA | South America | [187 KB](apps/airfields/AirfieldSA-v0.6.app?raw=true) |
+| Airfield WW | the world: only airfields with a four-letter code and a known frequency | [226 KB](apps/airfields/AirfieldWW-v0.7.app?raw=true) |
+| Airfield EU | Europe, Turkey, Cyprus, Russia to 60 E | [161 KB](apps/airfields/AirfieldEU-v0.7.app?raw=true) |
+| Airfield FR | France, every airfield | [47 KB](apps/airfields/AirfieldFR-v0.7.app?raw=true) |
+| Airfield AF | Africa | [69 KB](apps/airfields/AirfieldAF-v0.7.app?raw=true) |
+| Airfield AS | Asia | [90 KB](apps/airfields/AirfieldAS-v0.7.app?raw=true) |
+| Airfield NA | North America | [131 KB](apps/airfields/AirfieldNA-v0.7.app?raw=true) |
+| Airfield OC | Oceania | [71 KB](apps/airfields/AirfieldOC-v0.7.app?raw=true) |
+| Airfield SA | South America | [187 KB](apps/airfields/AirfieldSA-v0.7.app?raw=true) |
 
 How to use it: [user manual](apps/airfields/README.md).
 
