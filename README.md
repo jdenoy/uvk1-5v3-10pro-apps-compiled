@@ -19,7 +19,7 @@ official charts are the reference.
 New in 0.7: the frequency the radio is really tuned to, in small next to the
 channel name of the charts. 121.500 MHz is no longer listed.
 
-Version 0.6 was tested on a radio, with and without GPS.
+Tested on a radio, with and without GPS.
 
 | App | Airfields | Download |
 |---|---|---|
@@ -32,7 +32,8 @@ Version 0.6 was tested on a radio, with and without GPS.
 | Airfield OC | Oceania | [71 KB](apps/airfields/AirfieldOC-v0.7.app?raw=true) |
 | Airfield SA | South America | [187 KB](apps/airfields/AirfieldSA-v0.7.app?raw=true) |
 
-How to use it: [user manual](apps/airfields/README.md).
+How to use it: [user manual](apps/airfields/README.md). What changed:
+[changelog](apps/airfields/CHANGELOG.md).
 
 One is enough: they hold the same app with other airfields. The list around you
 needs a position: the GPS of the UV-K10 Pro, or K5Viewer on any radio.

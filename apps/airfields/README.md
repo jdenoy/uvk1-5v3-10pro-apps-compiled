@@ -10,7 +10,7 @@ without a phone or a network. It only receives and never transmits.
 > A listening aid, not for navigation. The data ages and may be wrong: the
 > official charts are the reference.
 
-Version 0.6 was tested on a radio, with and without GPS. The screens below are drawn by the
+Tested on a radio, with and without GPS. The screens below are drawn by the
 app's code on a computer.
 
 ## What you need
@@ -154,8 +154,7 @@ A new version of the app is the only way to update the data.
 
 ## Versions
 
-- 0.7: the tuned frequency next to the channel name; 121.500 MHz removed.
-- 0.6: first version shared.
+See the [changelog](CHANGELOG.md).
 
 ## Licence
 
