@@ -30,6 +30,8 @@ yet.**
 
 The files of the two radios are identical in this version: either works on both.
 
+How to use it: [user manual](apps/airfields/README.md).
+
 One is enough: they hold the same app with other airfields. The list around you
 needs a position: the GPS of the UV-K10 Pro, or K5Viewer on any radio.
 
