@@ -45,7 +45,8 @@ Data: SIA (France, AIRAC cycle of 24/12/2026) and
 ## App Update 0.3
 
 Installs or updates the apps of a UV-K10 Pro over Bluetooth. Tried on one
-radio, from a Mac. Bluetooth needs a firmware newer than 8.0.0.
+radio only, with several apps in a row. Bluetooth needs a firmware newer than
+8.0.0.
 
 Install App Update once from a computer, then send it apps from the
 [web page](https://jdenoy.github.io/uvk10pro_app-update/), in Chrome.
@@ -58,5 +59,9 @@ Install App Update once from a computer, then send it apps from the
 
 The version is in the file name, and older versions stay in the folder.
 `SHA256SUMS` lets you check a download: `shasum -a 256 -c SHA256SUMS`.
+
+`apps.json` lists the latest version of each app, with the fields of
+[fusion-community](https://github.com/armel/fusion-community): the web page reads
+it. `update_lists.py` writes both from the `.app` files.
 
 Apache 2.0. Copyright 2026 Johan Denoyer (F4WAT).
